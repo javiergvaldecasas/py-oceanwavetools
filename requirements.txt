@@ -1,0 +1,13 @@
+# Core dependencies
+numpy>=1.19.0
+pandas>=1.0.0
+scipy>=1.5.0
+matplotlib
+xarray
+# Testing
+pytest>=6.0.0
+pytest-cov>=2.0.0
+
+# Documentation
+sphinx>=3.0.0
+sphinx-rtd-theme>=0.5.0
